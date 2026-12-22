@@ -1,0 +1,12 @@
+# Preserve binary artifacts and normalize source text consistently.
+* text=auto
+*.pdf binary
+*.pptx binary
+*.joblib binary
+*.png binary
+*.zip binary
+*.bat text eol=crlf
+*.py text eol=lf
+*.csv text eol=lf
+*.md text eol=lf
+*.ipynb text eol=lf
