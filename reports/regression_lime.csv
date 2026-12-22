@@ -1,0 +1,11 @@
+Condition,LIME weight
+-0.45 < numeric__HistoricalMeanDemand <= 0.04,-3.9411079608881057
+category__Location_restaurant=0,-1.5638853794749357
+-0.77 < numeric__HourCos <= -0.04,-1.4041297691581631
+category__Location_market=0,1.3703578311553937
+category__Location_public parking lot=0,1.112450724809714
+-0.87 < numeric__Day <= 0.15,-1.0339260518399929
+-0.98 < numeric__DayOfWeek <= 0.05,-0.716054044092458
+numeric__MonthCos <= -1.11,-0.6620464013030387
+category__Location_golf=0,-0.6485382120866855
+category__Location_public institution=0,-0.6054582133411854

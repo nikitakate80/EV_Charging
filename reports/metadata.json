@@ -1,0 +1,72 @@
+{
+  "quality": {
+    "raw_rows": 72856,
+    "raw_missing_values": 0,
+    "duplicates_removed": 13,
+    "invalid_rows_removed": 17,
+    "clean_rows": 72826,
+    "demand_iqr_upper": 46.705,
+    "high_demand_outliers_retained": 3439,
+    "zero_duration_retained": 718,
+    "duration_timestamp_mismatch": 2813
+  },
+  "threshold": 14.2,
+  "minority_share": 0.49969509196419787,
+  "oversampling_applied": false,
+  "regression_model": "Random Forest",
+  "classification_model": "Random Forest",
+  "forecast_model": "Ridge lag regression",
+  "split_rows": {
+    "train": 50835,
+    "validation": 10929,
+    "test": 11027
+  },
+  "split_dates": {
+    "train": [
+      "2021-09-30 17:14:26",
+      "2022-07-01 22:26:48"
+    ],
+    "validation": [
+      "2022-07-02 00:09:40",
+      "2022-08-12 23:51:08"
+    ],
+    "test": [
+      "2022-08-13 00:04:09",
+      "2022-09-30 23:11:59"
+    ]
+  },
+  "excluded_split_boundary_rows": 35,
+  "class_counts": {
+    "train": {
+      "1": 25433,
+      "0": 25402
+    },
+    "validation": {
+      "0": 5515,
+      "1": 5414
+    },
+    "test": {
+      "0": 5660,
+      "1": 5367
+    }
+  },
+  "date_min": "2021-09-30 17:14:26",
+  "date_max": "2022-09-30 23:11:59",
+  "feature_columns": [
+    "Location",
+    "ChargerType",
+    "ChargerCompany",
+    "Hour",
+    "Day",
+    "Month",
+    "DayOfWeek",
+    "Weekend",
+    "HourSin",
+    "HourCos",
+    "MonthSin",
+    "MonthCos",
+    "HistoricalSessions",
+    "HistoricalMeanDemand",
+    "HistoricalMeanDuration"
+  ]
+}

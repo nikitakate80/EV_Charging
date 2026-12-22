@@ -1,0 +1,31 @@
+Feature,SHAP contribution
+numeric__HistoricalMeanDemand,-2.5195840202094972
+count__HistoricalSessions,-1.0445693229121824
+numeric__Hour,-0.4616414117839458
+category__ChargerType_1,-0.361538044541744
+numeric__HourSin,-0.28921857247566063
+numeric__HourCos,0.2371430253177822
+category__Location_apartment,-0.1851175671694847
+numeric__HistoricalMeanDuration,-0.18030911490763746
+category__ChargerType_0,-0.17475112677121096
+numeric__Day,-0.15488203083234353
+numeric__MonthCos,-0.14271895450051097
+numeric__MonthSin,0.10659349325521283
+numeric__Month,-0.1016846248317913
+numeric__DayOfWeek,0.0550947329355429
+category__ChargerCompany_0,-0.04716458354826969
+category__Location_resort,0.03633465771810318
+category__Location_public area,-0.035665068790626364
+category__Location_public institution,-0.026396183964427777
+category__Location_public parking lot,-0.02345783111721822
+category__Location_market,-0.020537989292439995
+category__Location_hotel,-0.020463998909022507
+category__ChargerCompany_1,0.015953602967391234
+category__Location_restaurant,-0.005583124891951563
+numeric__Weekend,-0.002382718596289024
+category__Location_company,-0.0009524274101693209
+category__Location_sightseeing,0.0
+category__Location_accommodation,0.0
+category__Location_bus garage,0.0
+category__Location_camping,0.0
+category__Location_golf,0.0
